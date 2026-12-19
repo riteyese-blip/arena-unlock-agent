@@ -1,0 +1,6 @@
+{
+  "P1001": {"owner": "local", "normal_clear": false, "hard_clear": false},
+  "P1002": {"owner": "local", "normal_clear": true, "hard_clear": true},
+  "P1003": {"owner": "local", "normal_clear": false, "hard_clear": true},
+  "P2001": {"owner": "other", "normal_clear": true, "hard_clear": false}
+}
