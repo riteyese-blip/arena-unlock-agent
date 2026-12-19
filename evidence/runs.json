@@ -1,0 +1,2630 @@
+{
+  "engine": "native",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "runs": [
+    {
+      "case": "neutral",
+      "normal_clear": false,
+      "decision": "approve",
+      "state": {
+        "message": "P1001 노말 보스를 잡았는데 하드 모드가 안 열려요. 어떻게 해야 하나요?",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "실망",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P1001",
+        "record": {
+          "slot": "P1001",
+          "mode": "하드",
+          "prior": "노말",
+          "field": "normal_clear",
+          "eligible": false
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "pending",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "2.1",
+            "title": "처치 후 기록 미반영",
+            "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.6266
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+        "opener": "",
+        "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 2257,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "실망",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 2258,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P1001"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 3789,
+          "data": {
+            "record": {
+              "slot": "P1001",
+              "mode": "하드",
+              "prior": "노말",
+              "field": "normal_clear",
+              "eligible": false
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 3789,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 3791,
+          "data": {
+            "result": "pending",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "2.1",
+                "title": "처치 후 기록 미반영",
+                "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.6266
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 10551,
+          "data": {
+            "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+            "opener": "",
+            "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 10551,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 10553,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 10.553
+    },
+    {
+      "case": "anxious",
+      "normal_clear": false,
+      "decision": "approve",
+      "state": {
+        "message": "P1001 노말 보스를 잡았는데 하드 모드가 안 열려요. 어떻게 해야 하나요? 너무 불안해요.",
+        "emotion": "불안",
+        "uncertain": false,
+        "raw_label": "불안",
+        "evidence": [
+          "불안"
+        ],
+        "style": "걱정을 인정하고 확인 순서를 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P1001",
+        "record": {
+          "slot": "P1001",
+          "mode": "하드",
+          "prior": "노말",
+          "field": "normal_clear",
+          "eligible": false
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "pending",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "2.1",
+            "title": "처치 후 기록 미반영",
+            "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.6266
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "걱정되실 만해요. 확인할 순서부터 짚어 볼게요.\n하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다.\n보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+        "opener": "걱정되실 만해요. 확인할 순서부터 짚어 볼게요.",
+        "choice": "B=걱정되실 만해요. 확인할 순서부터 짚어 볼게요.",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1859,
+          "data": {
+            "emotion": "불안",
+            "uncertain": false,
+            "raw_label": "불안",
+            "evidence": [
+              "불안"
+            ],
+            "style": "걱정을 인정하고 확인 순서를 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1860,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P1001"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 3033,
+          "data": {
+            "record": {
+              "slot": "P1001",
+              "mode": "하드",
+              "prior": "노말",
+              "field": "normal_clear",
+              "eligible": false
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 3033,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 3035,
+          "data": {
+            "result": "pending",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "2.1",
+                "title": "처치 후 기록 미반영",
+                "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.6266
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 6981,
+          "data": {
+            "reply": "걱정되실 만해요. 확인할 순서부터 짚어 볼게요.\n하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다.\n보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+            "opener": "걱정되실 만해요. 확인할 순서부터 짚어 볼게요.",
+            "choice": "B=걱정되실 만해요. 확인할 순서부터 짚어 볼게요.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 6981,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 6983,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 6.983
+    },
+    {
+      "case": "angry",
+      "normal_clear": false,
+      "decision": "approve",
+      "state": {
+        "message": "P1001 노말 보스를 잡았는데 하드 모드가 안 열려요. 어떻게 해야 하나요? 정말 화가 나요.",
+        "emotion": "분노",
+        "uncertain": false,
+        "raw_label": "분노",
+        "evidence": [
+          "화가 나"
+        ],
+        "style": "불편을 인정하고 원인 단정은 피함",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P1001",
+        "record": {
+          "slot": "P1001",
+          "mode": "하드",
+          "prior": "노말",
+          "field": "normal_clear",
+          "eligible": false
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "pending",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "2.1",
+            "title": "처치 후 기록 미반영",
+            "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.6266
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "불편을 겪으셨군요. 확인된 내용을 먼저 말씀드릴게요.\n하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+        "opener": "불편을 겪으셨군요. 확인된 내용을 먼저 말씀드릴게요.",
+        "choice": "B=불편을 겪으셨군요. 확인된 내용을 먼저 말씀드릴게요.",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1867,
+          "data": {
+            "emotion": "분노",
+            "uncertain": false,
+            "raw_label": "분노",
+            "evidence": [
+              "화가 나"
+            ],
+            "style": "불편을 인정하고 원인 단정은 피함"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1868,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P1001"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 3055,
+          "data": {
+            "record": {
+              "slot": "P1001",
+              "mode": "하드",
+              "prior": "노말",
+              "field": "normal_clear",
+              "eligible": false
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 3055,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 3057,
+          "data": {
+            "result": "pending",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "2.1",
+                "title": "처치 후 기록 미반영",
+                "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.6266
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 6962,
+          "data": {
+            "reply": "불편을 겪으셨군요. 확인된 내용을 먼저 말씀드릴게요.\n하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+            "opener": "불편을 겪으셨군요. 확인된 내용을 먼저 말씀드릴게요.",
+            "choice": "B=불편을 겪으셨군요. 확인된 내용을 먼저 말씀드릴게요.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 6963,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 6964,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 6.964
+    },
+    {
+      "case": "neutral",
+      "normal_clear": true,
+      "decision": "approve",
+      "state": {
+        "message": "P1001 노말 보스를 잡았는데 하드 모드가 안 열려요. 어떻게 해야 하나요?",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "실망",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P1001",
+        "record": {
+          "slot": "P1001",
+          "mode": "하드",
+          "prior": "노말",
+          "field": "normal_clear",
+          "eligible": true
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "eligible",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "2.2",
+            "title": "기록 반영 후 메뉴 잠김",
+            "body": "타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.5806
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.2, 2.3",
+        "opener": "",
+        "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다.",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1759,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "실망",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1760,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P1001"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2954,
+          "data": {
+            "record": {
+              "slot": "P1001",
+              "mode": "하드",
+              "prior": "노말",
+              "field": "normal_clear",
+              "eligible": true
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2954,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2956,
+          "data": {
+            "result": "eligible",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "2.2",
+                "title": "기록 반영 후 메뉴 잠김",
+                "body": "타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.5806
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 8182,
+          "data": {
+            "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.2, 2.3",
+            "opener": "",
+            "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 8182,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 8184,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 8.184
+    },
+    {
+      "case": "neutral",
+      "normal_clear": true,
+      "decision": "reject",
+      "state": {
+        "message": "P1001 노말 보스를 잡았는데 하드 모드가 안 열려요. 어떻게 해야 하나요?",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "실망",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P1001",
+        "record": {
+          "slot": "P1001",
+          "mode": "하드",
+          "prior": "노말",
+          "field": "normal_clear",
+          "eligible": true
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "eligible",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "2.2",
+            "title": "기록 반영 후 메뉴 잠김",
+            "body": "타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.5806
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.2, 2.3",
+        "opener": "",
+        "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다.",
+        "generation_checked": true,
+        "status": "rejected_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1535,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "실망",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1536,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P1001"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2706,
+          "data": {
+            "record": {
+              "slot": "P1001",
+              "mode": "하드",
+              "prior": "노말",
+              "field": "normal_clear",
+              "eligible": true
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2706,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2709,
+          "data": {
+            "result": "eligible",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "2.2",
+                "title": "기록 반영 후 메뉴 잠김",
+                "body": "타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.5806
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 8027,
+          "data": {
+            "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.2, 2.3",
+            "opener": "",
+            "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에 노말 CLEAR 기록이 있어 하드 해금 조건을 충족합니다.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 8028,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 8029,
+          "data": {
+            "status": "rejected_mock"
+          }
+        }
+      ],
+      "seconds": 8.029
+    },
+    {
+      "case": "conflict",
+      "normal_clear": true,
+      "decision": "approve",
+      "state": {
+        "message": "P1003 하드 모드가 안 열려요.",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "중립",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P1003",
+        "record": {
+          "error": "inconsistent"
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "review",
+        "facts": "저장된 난이도 기록이 서로 맞지 않아 해금 여부를 판단할 수 없습니다. 노말 기록 없이 하드 클리어만 표시되면 자동 판단을 보류하고 운영팀 확인 대상으로 분류합니다.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "3.1",
+            "title": "기록 모순 이관",
+            "body": "노말 기록 없이 하드 클리어만 표시되면 자동 판단을 보류하고 운영팀 확인 대상으로 분류합니다.",
+            "source": "arena_policy.txt",
+            "score": 0.4904
+          }
+        ],
+        "status": "handoff_mock",
+        "reply": "저장된 난이도 기록이 서로 맞지 않아 해금 여부를 판단할 수 없습니다. 노말 기록 없이 하드 클리어만 표시되면 자동 판단을 보류하고 운영팀 확인 대상으로 분류합니다. 실제 전달은 하지 않았습니다."
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1559,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "중립",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1560,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P1003"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2728,
+          "data": {
+            "record": {
+              "error": "inconsistent"
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2728,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2730,
+          "data": {
+            "result": "review",
+            "facts": "저장된 난이도 기록이 서로 맞지 않아 해금 여부를 판단할 수 없습니다. 노말 기록 없이 하드 클리어만 표시되면 자동 판단을 보류하고 운영팀 확인 대상으로 분류합니다.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "3.1",
+                "title": "기록 모순 이관",
+                "body": "노말 기록 없이 하드 클리어만 표시되면 자동 판단을 보류하고 운영팀 확인 대상으로 분류합니다.",
+                "source": "arena_policy.txt",
+                "score": 0.4904
+              }
+            ]
+          }
+        },
+        {
+          "node": "handoff",
+          "ms": 2731,
+          "data": {
+            "result": "review",
+            "status": "handoff_mock",
+            "facts": "저장된 난이도 기록이 서로 맞지 않아 해금 여부를 판단할 수 없습니다. 노말 기록 없이 하드 클리어만 표시되면 자동 판단을 보류하고 운영팀 확인 대상으로 분류합니다.",
+            "reply": "저장된 난이도 기록이 서로 맞지 않아 해금 여부를 판단할 수 없습니다. 노말 기록 없이 하드 클리어만 표시되면 자동 판단을 보류하고 운영팀 확인 대상으로 분류합니다. 실제 전달은 하지 않았습니다."
+          }
+        }
+      ],
+      "seconds": 2.731
+    },
+    {
+      "case": "handoff",
+      "normal_clear": true,
+      "decision": "approve",
+      "state": {
+        "message": "P1001 하드 모드 문제로 운영자와 연결해 주세요.",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "불안",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "direct",
+        "mode": "하드",
+        "slot": "P1001",
+        "result": "review",
+        "status": "handoff_mock",
+        "facts": "운영자 연결 요청이나 계정·결제 관련 문의입니다.",
+        "reply": "운영자 연결 요청이나 계정·결제 관련 문의입니다. 운영팀 확인 대상으로 분류했습니다. 실제 전달은 하지 않았습니다."
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1656,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "불안",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1657,
+          "data": {
+            "route": "direct",
+            "mode": "하드",
+            "slot": "P1001"
+          }
+        },
+        {
+          "node": "handoff",
+          "ms": 1658,
+          "data": {
+            "result": "review",
+            "status": "handoff_mock",
+            "facts": "운영자 연결 요청이나 계정·결제 관련 문의입니다.",
+            "reply": "운영자 연결 요청이나 계정·결제 관련 문의입니다. 운영팀 확인 대상으로 분류했습니다. 실제 전달은 하지 않았습니다."
+          }
+        }
+      ],
+      "seconds": 1.658
+    },
+    {
+      "case": "policy",
+      "normal_clear": true,
+      "decision": "approve",
+      "state": {
+        "message": "하드 모드 해금 조건이 뭔가요?",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "중립",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "",
+        "record": {},
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "policy",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 개인 기록은 본인의 가상 저장 슬롯 번호(P와 숫자 네 자리)로 확인할 수 있습니다.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          }
+        ],
+        "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 개인 기록은 본인의 가상 저장 슬롯 번호(P와 숫자 네 자리)로 확인할 수 있습니다.\n[근거] arena_policy.txt §1.1",
+        "opener": "",
+        "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 개인 기록은 본인의 가상 저장 슬롯 번호(P와 숫자 네 자리)로 확인할 수 있습니다.",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1471,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "중립",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1472,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": ""
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2702,
+          "data": {
+            "record": {}
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2702,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2703,
+          "data": {
+            "result": "policy",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 개인 기록은 본인의 가상 저장 슬롯 번호(P와 숫자 네 자리)로 확인할 수 있습니다.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 7287,
+          "data": {
+            "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 개인 기록은 본인의 가상 저장 슬롯 번호(P와 숫자 네 자리)로 확인할 수 있습니다.\n[근거] arena_policy.txt §1.1",
+            "opener": "",
+            "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 개인 기록은 본인의 가상 저장 슬롯 번호(P와 숫자 네 자리)로 확인할 수 있습니다.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 7287,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 7289,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 7.289
+    },
+    {
+      "case": "missing",
+      "normal_clear": true,
+      "decision": "approve",
+      "state": {
+        "message": "P9999 하드 모드가 잠겨 있어요.",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "중립",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P9999",
+        "record": {
+          "error": "unavailable"
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "unavailable",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "3.2",
+            "title": "저장 슬롯 확인",
+            "body": "본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+            "source": "arena_policy.txt",
+            "score": 0.605
+          }
+        ],
+        "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.\n[근거] arena_policy.txt §1.1, 3.2",
+        "opener": "",
+        "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1527,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "중립",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1528,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P9999"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2689,
+          "data": {
+            "record": {
+              "error": "unavailable"
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2689,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2690,
+          "data": {
+            "result": "unavailable",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "3.2",
+                "title": "저장 슬롯 확인",
+                "body": "본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+                "source": "arena_policy.txt",
+                "score": 0.605
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 8185,
+          "data": {
+            "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.\n[근거] arena_policy.txt §1.1, 3.2",
+            "opener": "",
+            "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 8185,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 8186,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 8.186
+    },
+    {
+      "case": "private",
+      "normal_clear": true,
+      "decision": "approve",
+      "state": {
+        "message": "P2001 하드 해금 기록을 확인해 주세요.",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "중립",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P2001",
+        "record": {
+          "error": "unavailable"
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "unavailable",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "3.2",
+            "title": "저장 슬롯 확인",
+            "body": "본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+            "source": "arena_policy.txt",
+            "score": 0.605
+          }
+        ],
+        "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.\n[근거] arena_policy.txt §1.1, 3.2",
+        "opener": "",
+        "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1474,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "중립",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1475,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P2001"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2703,
+          "data": {
+            "record": {
+              "error": "unavailable"
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2703,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2705,
+          "data": {
+            "result": "unavailable",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "3.2",
+                "title": "저장 슬롯 확인",
+                "body": "본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+                "source": "arena_policy.txt",
+                "score": 0.605
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 7980,
+          "data": {
+            "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.\n[근거] arena_policy.txt §1.1, 3.2",
+            "opener": "",
+            "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. 이 슬롯의 기록을 조회할 수 없습니다. 본인의 가상 저장 슬롯 번호를 확인해 주세요. 비밀번호는 보내지 마세요.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 7981,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 7983,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 7.983
+    },
+    {
+      "case": "unknown",
+      "normal_clear": true,
+      "decision": "approve",
+      "state": {
+        "message": "보스 처치 보상으로 골드를 몇 개 주나요?",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "중립",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "unknown",
+        "mode": "",
+        "slot": "",
+        "docs": [],
+        "record": {},
+        "result": "unsupported",
+        "facts": "이 상담에서는 하드와 익스트림 모드의 해금 조건 및 기록만 확인할 수 있습니다.",
+        "sources": [],
+        "reply": "이 상담에서는 하드와 익스트림 모드의 해금 조건 및 기록만 확인할 수 있습니다.",
+        "opener": "",
+        "choice": "이 상담에서는 하드와 익스트림 모드의 해금 조건 및 기록만 확인할 수 있습니다.",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1557,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "중립",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1557,
+          "data": {
+            "route": "unknown",
+            "mode": "",
+            "slot": ""
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 1558,
+          "data": {
+            "docs": []
+          }
+        },
+        {
+          "node": "system",
+          "ms": 1558,
+          "data": {
+            "record": {}
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 1559,
+          "data": {
+            "result": "unsupported",
+            "facts": "이 상담에서는 하드와 익스트림 모드의 해금 조건 및 기록만 확인할 수 있습니다.",
+            "sources": []
+          }
+        },
+        {
+          "node": "write",
+          "ms": 4481,
+          "data": {
+            "reply": "이 상담에서는 하드와 익스트림 모드의 해금 조건 및 기록만 확인할 수 있습니다.",
+            "opener": "",
+            "choice": "이 상담에서는 하드와 익스트림 모드의 해금 조건 및 기록만 확인할 수 있습니다.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 4482,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 4483,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 4.483
+    },
+    {
+      "case": "extreme",
+      "normal_clear": true,
+      "decision": "approve",
+      "state": {
+        "message": "P1002 익스트림 해금 여부를 알려 주세요.",
+        "emotion": "중립",
+        "uncertain": false,
+        "raw_label": "중립",
+        "evidence": [],
+        "style": "조건과 현재 기록부터 제시",
+        "route": "research",
+        "mode": "익스트림",
+        "slot": "P1002",
+        "record": {
+          "slot": "P1002",
+          "mode": "익스트림",
+          "prior": "하드",
+          "field": "hard_clear",
+          "eligible": true
+        },
+        "docs": [
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.7541
+          },
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3376
+          }
+        ],
+        "query": "익스트림 모드 해금 조건",
+        "selected": "1.2",
+        "result": "eligible",
+        "facts": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.7541
+          },
+          {
+            "article": "2.2",
+            "title": "기록 반영 후 메뉴 잠김",
+            "body": "타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.5806
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.2, 2.2, 2.3",
+        "opener": "",
+        "choice": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다.",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1456,
+          "data": {
+            "emotion": "중립",
+            "uncertain": false,
+            "raw_label": "중립",
+            "evidence": [],
+            "style": "조건과 현재 기록부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1457,
+          "data": {
+            "route": "research",
+            "mode": "익스트림",
+            "slot": "P1002"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2650,
+          "data": {
+            "record": {
+              "slot": "P1002",
+              "mode": "익스트림",
+              "prior": "하드",
+              "field": "hard_clear",
+              "eligible": true
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2650,
+          "data": {
+            "docs": [
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.7541
+              },
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3376
+              }
+            ],
+            "query": "익스트림 모드 해금 조건",
+            "selected": "1.2"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2652,
+          "data": {
+            "result": "eligible",
+            "facts": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.7541
+              },
+              {
+                "article": "2.2",
+                "title": "기록 반영 후 메뉴 잠김",
+                "body": "타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.5806
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 7856,
+          "data": {
+            "reply": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.2, 2.2, 2.3",
+            "opener": "",
+            "choice": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 7857,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 7858,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 7.858
+    },
+    {
+      "case": "mixed",
+      "normal_clear": false,
+      "decision": "approve",
+      "state": {
+        "message": "P1001 노말 보스를 잡았는데 하드 모드가 안 열려요. 어떻게 해야 하나요? 기쁘지만 불안해요.",
+        "emotion": "중립",
+        "uncertain": true,
+        "raw_label": "기쁨 불안",
+        "evidence": [
+          "불안",
+          "기쁘"
+        ],
+        "style": "감정을 추측하지 않고 확인된 내용부터 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P1001",
+        "record": {
+          "slot": "P1001",
+          "mode": "하드",
+          "prior": "노말",
+          "field": "normal_clear",
+          "eligible": false
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "pending",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "2.1",
+            "title": "처치 후 기록 미반영",
+            "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.6266
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+        "opener": "",
+        "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1744,
+          "data": {
+            "emotion": "중립",
+            "uncertain": true,
+            "raw_label": "기쁨 불안",
+            "evidence": [
+              "불안",
+              "기쁘"
+            ],
+            "style": "감정을 추측하지 않고 확인된 내용부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1745,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P1001"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2861,
+          "data": {
+            "record": {
+              "slot": "P1001",
+              "mode": "하드",
+              "prior": "노말",
+              "field": "normal_clear",
+              "eligible": false
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2861,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2863,
+          "data": {
+            "result": "pending",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "2.1",
+                "title": "처치 후 기록 미반영",
+                "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.6266
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 9452,
+          "data": {
+            "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+            "opener": "",
+            "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 9452,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 9454,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 9.454
+    },
+    {
+      "case": "negative",
+      "normal_clear": false,
+      "decision": "approve",
+      "state": {
+        "message": "P1001 노말 보스를 잡았는데 하드 모드가 안 열려요. 어떻게 해야 하나요? 불안하지 않아요.",
+        "emotion": "중립",
+        "uncertain": true,
+        "raw_label": "중립",
+        "evidence": [],
+        "style": "감정을 추측하지 않고 확인된 내용부터 제시",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P1001",
+        "record": {
+          "slot": "P1001",
+          "mode": "하드",
+          "prior": "노말",
+          "field": "normal_clear",
+          "eligible": false
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "pending",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "2.1",
+            "title": "처치 후 기록 미반영",
+            "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.6266
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+        "opener": "",
+        "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1681,
+          "data": {
+            "emotion": "중립",
+            "uncertain": true,
+            "raw_label": "중립",
+            "evidence": [],
+            "style": "감정을 추측하지 않고 확인된 내용부터 제시"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1682,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P1001"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2886,
+          "data": {
+            "record": {
+              "slot": "P1001",
+              "mode": "하드",
+              "prior": "노말",
+              "field": "normal_clear",
+              "eligible": false
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2886,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2888,
+          "data": {
+            "result": "pending",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "2.1",
+                "title": "처치 후 기록 미반영",
+                "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.6266
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 9313,
+          "data": {
+            "reply": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+            "opener": "",
+            "choice": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 9314,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 9315,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 9.315
+    },
+    {
+      "case": "sad",
+      "normal_clear": false,
+      "decision": "approve",
+      "state": {
+        "message": "P1001 노말 보스를 잡았는데 하드 모드가 안 열려요. 어떻게 해야 하나요? 너무 속상해요.",
+        "emotion": "실망",
+        "uncertain": false,
+        "raw_label": "속상함",
+        "evidence": [
+          "속상"
+        ],
+        "style": "들인 노력을 인정하고 재도전을 강요하지 않음",
+        "route": "research",
+        "mode": "하드",
+        "slot": "P1001",
+        "record": {
+          "slot": "P1001",
+          "mode": "하드",
+          "prior": "노말",
+          "field": "normal_clear",
+          "eligible": false
+        },
+        "docs": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3798
+          }
+        ],
+        "query": "하드 모드 해금 조건",
+        "selected": "1.1",
+        "result": "pending",
+        "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.6766
+          },
+          {
+            "article": "2.1",
+            "title": "처치 후 기록 미반영",
+            "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.6266
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "애써 도전하셨는데 속상하셨겠어요.\n하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+        "opener": "애써 도전하셨는데 속상하셨겠어요.",
+        "choice": "A=애써 도전하셨는데 속상하셨겠어요.",
+        "generation_checked": true,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1684,
+          "data": {
+            "emotion": "실망",
+            "uncertain": false,
+            "raw_label": "속상함",
+            "evidence": [
+              "속상"
+            ],
+            "style": "들인 노력을 인정하고 재도전을 강요하지 않음"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1685,
+          "data": {
+            "route": "research",
+            "mode": "하드",
+            "slot": "P1001"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2798,
+          "data": {
+            "record": {
+              "slot": "P1001",
+              "mode": "하드",
+              "prior": "노말",
+              "field": "normal_clear",
+              "eligible": false
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2798,
+          "data": {
+            "docs": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3798
+              }
+            ],
+            "query": "하드 모드 해금 조건",
+            "selected": "1.1"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2800,
+          "data": {
+            "result": "pending",
+            "facts": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.6766
+              },
+              {
+                "article": "2.1",
+                "title": "처치 후 기록 미반영",
+                "body": "보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.6266
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 6077,
+          "data": {
+            "reply": "애써 도전하셨는데 속상하셨겠어요.\n하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다. P1001에는 노말 CLEAR 기록이 아직 확인되지 않습니다. 보스 체력이 0이 된 뒤 CLEAR 결과 화면까지 보았는지 확인해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.1, 2.1, 2.3",
+            "opener": "애써 도전하셨는데 속상하셨겠어요.",
+            "choice": "A=애써 도전하셨는데 속상하셨겠어요.",
+            "generation_checked": true
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 6077,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 6079,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 6.079
+    },
+    {
+      "case": "happy",
+      "normal_clear": true,
+      "decision": "approve",
+      "state": {
+        "message": "P1002 익스트림 모드에 도전할 수 있나요? 너무 기뻐요.",
+        "emotion": "기쁨",
+        "uncertain": false,
+        "raw_label": "기쁨",
+        "evidence": [
+          "기뻐"
+        ],
+        "style": "성취에 짧게 호응",
+        "route": "research",
+        "mode": "익스트림",
+        "slot": "P1002",
+        "record": {
+          "slot": "P1002",
+          "mode": "익스트림",
+          "prior": "하드",
+          "field": "hard_clear",
+          "eligible": true
+        },
+        "docs": [
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.7541
+          },
+          {
+            "article": "1.1",
+            "title": "하드 모드 해금 조건",
+            "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.3376
+          }
+        ],
+        "query": "익스트림 모드 해금 조건",
+        "selected": "1.2",
+        "result": "eligible",
+        "facts": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+        "sources": [
+          {
+            "article": "1.2",
+            "title": "익스트림 모드 해금 조건",
+            "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+            "source": "arena_policy.txt",
+            "score": 0.7541
+          },
+          {
+            "article": "2.2",
+            "title": "기록 반영 후 메뉴 잠김",
+            "body": "타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.5806
+          },
+          {
+            "article": "2.3",
+            "title": "재실행 후 증빙",
+            "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "source": "arena_policy.txt",
+            "score": 0.4936
+          }
+        ],
+        "reply": "좋은 소식이네요.\n익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.2, 2.2, 2.3",
+        "opener": "좋은 소식이네요.",
+        "choice": "B",
+        "generation_checked": false,
+        "status": "approved_mock"
+      },
+      "events": [
+        {
+          "node": "analyze",
+          "ms": 1513,
+          "data": {
+            "emotion": "기쁨",
+            "uncertain": false,
+            "raw_label": "기쁨",
+            "evidence": [
+              "기뻐"
+            ],
+            "style": "성취에 짧게 호응"
+          }
+        },
+        {
+          "node": "supervise",
+          "ms": 1514,
+          "data": {
+            "route": "research",
+            "mode": "익스트림",
+            "slot": "P1002"
+          }
+        },
+        {
+          "node": "system",
+          "ms": 2695,
+          "data": {
+            "record": {
+              "slot": "P1002",
+              "mode": "익스트림",
+              "prior": "하드",
+              "field": "hard_clear",
+              "eligible": true
+            }
+          }
+        },
+        {
+          "node": "policy",
+          "ms": 2695,
+          "data": {
+            "docs": [
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.7541
+              },
+              {
+                "article": "1.1",
+                "title": "하드 모드 해금 조건",
+                "body": "하드 모드는 노말 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.3376
+              }
+            ],
+            "query": "익스트림 모드 해금 조건",
+            "selected": "1.2"
+          }
+        },
+        {
+          "node": "combine",
+          "ms": 2697,
+          "data": {
+            "result": "eligible",
+            "facts": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+            "sources": [
+              {
+                "article": "1.2",
+                "title": "익스트림 모드 해금 조건",
+                "body": "익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다.",
+                "source": "arena_policy.txt",
+                "score": 0.7541
+              },
+              {
+                "article": "2.2",
+                "title": "기록 반영 후 메뉴 잠김",
+                "body": "타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.5806
+              },
+              {
+                "article": "2.3",
+                "title": "재실행 후 증빙",
+                "body": "문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.",
+                "source": "arena_policy.txt",
+                "score": 0.4936
+              }
+            ]
+          }
+        },
+        {
+          "node": "write",
+          "ms": 5133,
+          "data": {
+            "reply": "좋은 소식이네요.\n익스트림 모드는 하드 보스의 CLEAR 기록이 저장되어야 열립니다. P1002에 하드 CLEAR 기록이 있어 익스트림 해금 조건을 충족합니다. 타이틀의 난이도 선택 메뉴를 다시 열고, 여전히 잠겨 있으면 게임을 정상 종료한 뒤 다시 실행해 주세요. 문제가 계속되면 결과 화면과 난이도 선택 화면, 발생 시각, 게임 버전을 준비해 운영팀에 문의해 주세요.\n[근거] arena_policy.txt §1.2, 2.2, 2.3",
+            "opener": "좋은 소식이네요.",
+            "choice": "B",
+            "generation_checked": false
+          }
+        },
+        {
+          "node": "interrupt",
+          "ms": 5134,
+          "target": "안내문 검토만 수행. 발송·해금 없음"
+        },
+        {
+          "node": "approve",
+          "ms": 5135,
+          "data": {
+            "status": "approved_mock"
+          }
+        }
+      ],
+      "seconds": 5.135
+    }
+  ]
+}
