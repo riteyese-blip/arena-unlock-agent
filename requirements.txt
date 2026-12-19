@@ -1,0 +1,4 @@
+langchain-core==1.7.6
+langgraph==1.2.20
+langchain-ollama==1.1.0
+

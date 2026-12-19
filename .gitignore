@@ -1,0 +1,17 @@
+.env
+.env.*
+.venv/
+venv/
+*.key
+*.pem
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+results/
+*.log
+*.mp4
+*.pdf
+*.hwp
+*.docx
+
